@@ -1,0 +1,1001 @@
+[2m12:12:33 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:12:33 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:12:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:12:34 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:12:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:12:34 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:12:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:12:34 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:12:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:12:34 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:12:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:12:34 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:08 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:12 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:14 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:15 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:15 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:16 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:17 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "category" is not a registered scale.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getScale node_modules/chart.js/dist/chart.js:5049:20
+ > node_modules/chart.js/dist/chart.js:5823:44
+ > each node_modules/chart.js/dist/chunks/helpers.dataset.js:92:19
+ > Chart.buildOrUpdateScales node_modules/chart.js/dist/chart.js:5810:8
+ > Chart._updateScales node_modules/chart.js/dist/chart.js:5962:13
+ > Chart.update node_modules/chart.js/dist/chart.js:5918:13
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: "arc" is not a registered element.
+[39m > Registry._get node_modules/chart.js/dist/chart.js:5096:18
+ > Registry.getElement node_modules/chart.js/dist/chart.js:5043:20
+ > Chart.buildOrUpdateControllers node_modules/chart.js/dist/chart.js:5894:46
+ > Chart.update node_modules/chart.js/dist/chart.js:5928:36
+ > Chart.<anonymous> node_modules/chart.js/dist/chart.js:5687:47
+ > Chart._doResize node_modules/chart.js/dist/chunks/helpers.dataset.js:602:15
+ > Chart._resize node_modules/chart.js/dist/chart.js:5776:21
+ > Chart.resize node_modules/chart.js/dist/chart.js:5747:17
+ > attached node_modules/chart.js/dist/chart.js:6311:17
+ > Chart.bindResponsiveEvents node_modules/chart.js/dist/chart.js:6323:12
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '0' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '1' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m12:48:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Canvas is already in use. Chart with ID '2' must be destroyed before the canvas with ID '' can be reused.
+[39m > new Chart node_modules/chart.js/dist/chart.js:5653:18
+ > renderChart node_modules/react-chartjs-2/dist/index.js:84:27
+ > node_modules/react-chartjs-2/dist/index.js:148:8
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25989:19
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > commitHookEffectListMount node_modules/react-dom/cjs/react-dom-client.development.js:13249:28
+ > commitHookPassiveMountEffects node_modules/react-dom/cjs/react-dom-client.development.js:13336:10
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15832:10
+ > recursivelyTraverseReconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15784:8
+ > reconnectPassiveEffects node_modules/react-dom/cjs/react-dom-client.development.js:15824:10
+
+[2m12:48:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ForwardRef(ChartComponent)> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m11:59:04 a. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m11:59:05 a. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m11:59:12 a. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m11:59:15 a. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m11:59:44 a. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/features/invoicing/InvoiceForm.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m11:59:49 a. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/features/invoicing/InvoiceForm.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m11:59:49 a. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/features/invoicing/InvoiceForm.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m12:11:05 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReferenceError: quickFilters is not defined
+    at InvoiceList (http://127.0.0.1:5173/src/features/invoicing/InvoiceList.jsx?t=1778775062949:291:20)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:12868:12)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:5569:16)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:851:66)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:8429:92)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:8325:37)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:7994:27)
+
+The above error occurred in the <InvoiceList> component.
+
+React will try to recreate this component tree from scratch using the error boundary you provided, ErrorBoundary.
+
+[2m12:11:05 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mErrorBoundary captured a render error: ReferenceError: quickFilters is not defined
+    at InvoiceList (http://127.0.0.1:5173/src/features/invoicing/InvoiceList.jsx?t=1778775062949:291:20)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:12868:12)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:5569:16)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:851:66)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:8429:92)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:8325:37)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f39a12f4:7994:27) {"componentStack":"\n    at InvoiceList (http://127.0.0.1:5173/src/features/invoicing/InvoiceList.jsx?t=1778775062949:17:16)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=fc75b039:4061:26)\n    at Outlet (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=fc75b039:4641:25)\n    at div (<anonymous>)\n    at div (<anonymous>)\n    at MotionDOMComponent (http://127.0.0.1:5173/node_modules/.vite/deps/framer-motion.js?v=e5c2b0c1:9779:35)\n    at main (<anonymous>)\n    at div (<anonymous>)\n    at AppShell (http://127.0.0.1:5173/src/components/layout/AppShell.jsx?t=1778774323745:108:19)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=fc75b039:4061:26)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=fc75b039:4694:19)\n    at App (http://127.0.0.1:5173/src/App.jsx?t=1778774341304:28:25)\n    at ErrorBoundary (http://127.0.0.1:5173/src/components/ui/ErrorBoundary.jsx:5:8)\n    at Router (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=fc75b039:4646:29)\n    at BrowserRouter (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=fc75b039:7071:26)"}
+[2m12:11:33 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m12:15:05 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T16:15:05.113Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m12:42:16 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T16:42:16.468Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m12:46:46 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m12:47:19 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T16:47:19.258Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m12:48:14 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T16:48:14.116Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m1:02:52 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:02:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:05:58 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:05:58.806Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m1:06:21 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:06:21.712Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m1:06:22 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:23 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:24 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:25 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:25 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:36 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:36 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:38 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:41 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:53 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:54 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:54 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-8abc83b4-9f63-4ade-9764-903642a04e45`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:06:58 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:16:19 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:16:19 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:16:19 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:16:30 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:18:24 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:18:24.165Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m1:21:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:21:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:21:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:21:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:22:21 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:22:21.126Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m1:27:11 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:27:11 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:27:11 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:27:11 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mNo se pudo iniciar la sincronizacion Firestore: FirebaseError: Missing or insufficient permissions.
+[2m1:33:08 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:33:08.192Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m1:38:03 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:03 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:03 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:04 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:04 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:04 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:04 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:05 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:05 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:06 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:06 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:06 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:07 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:07 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:22 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:22 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:23 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:23 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:23 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:23 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:24 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:24 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:24 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:25 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:25 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:25 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:26 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:26 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:26 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:26 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:26 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:27 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:27 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:27 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:28 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:28 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:28 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:29 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:29 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:29 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:29 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:30 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:30 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:31 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:31 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:31 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:32 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:32 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:32 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:32 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:32 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:33 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:33 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:33 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:34 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:35 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:35 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:35 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:35 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:36 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:36 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:37 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:37 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:38 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:38 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:38 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:38 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:38:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:39:12 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:39:12.086Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m1:44:55 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:44:55.886Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.163Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.280Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.385Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.408Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.421Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.426Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.430Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.439Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.453Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.470Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.485Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.496Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.502Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.506Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.511Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.514Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:40.519Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Release target'.
+[2m1:45:41 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:45:41 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:45:41 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:45:42 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:45:42 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:45:42 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:45:42 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:45:56 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:45:56.133Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m1:52:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:52:40 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:53:35 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:53:35.341Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Backfill Indexes'.
+[2m1:53:43 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[2026-05-14T17:53:43.726Z]  @firebase/firestore: Firestore (12.13.0): Failed to obtain primary lease for action 'Apply remote event'.
+[2m1:53:49 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m1:53:49 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mEncountered two children with the same key, `product-2150b4ac-8ca5-4829-8a85-dbc9a9ec51b5`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[2m2:23:58 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/features/reports/Reports.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m2:23:58 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/features/reports/Reports.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m2:23:58 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/features/reports/Reports.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m2:23:58 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/features/reports/Reports.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m2:23:58 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/features/reports/Reports.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m3:48:01 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mFirebaseError[22m: initializeFirestore() has already been called with different options. To avoid this error, call initializeFirestore() with the same options as when it was originally called, or call getFirestore() to return the already initialized instance.
+[39m

@@ -1,0 +1,70 @@
+[2m3:22:38 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22m[2026-06-02T19:22:38.788Z]  @firebase/firestore: Firestore (12.13.0): WebChannelConnection RPC 'Listen' stream 0x8bb9bd9b transport errored. Name: undefined Message: undefined
+[2m4:27:42 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReferenceError: findInvoiceForMovement is not defined
+    at http://127.0.0.1:5174/src/features/dashboard/DashboardKpiPage.jsx?t=1780432061522:943:56
+    at Array.map (<anonymous>)
+    at cashReport (http://127.0.0.1:5174/src/features/dashboard/DashboardKpiPage.jsx?t=1780432061522:936:31)
+    at buildKpiReport (http://127.0.0.1:5174/src/features/dashboard/DashboardKpiPage.jsx?t=1780432061522:727:30)
+    at http://127.0.0.1:5174/src/features/dashboard/DashboardKpiPage.jsx?t=1780432061522:132:31
+    at updateMemo (http://127.0.0.1:5174/node_modules/.vite/deps/react-dom_client.js?v=fa4835f3:4948:16)
+    at Object.useMemo (http://127.0.0.1:5174/node_modules/.vite/deps/react-dom_client.js?v=fa4835f3:13276:13)
+    at exports.useMemo (http://127.0.0.1:5174/node_modules/.vite/deps/react.js?v=fa4835f3:736:31)
+    at DashboardKpiPage (http://127.0.0.1:5174/src/features/dashboard/DashboardKpiPage.jsx?t=1780432061522:132:17)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5174/node_modules/.vite/deps/react-dom_client.js?v=fa4835f3:12868:12)
+
+The above error occurred in the <DashboardKpiPage> component.
+
+React will try to recreate this component tree from scratch using the error boundary you provided, ErrorBoundary.
+
+ routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:28 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:28 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:28 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:28 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:50 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:50 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:50 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:50 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:51 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:51 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:55 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:56 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:15:56 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:18:20 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:18:20 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:18:20 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:18:20 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:18:21 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:18:21 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:21:20 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:21:20 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:21:20 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:21:20 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:22:01 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:22:01 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:23:20 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:23:20 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:23:50 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:23:50 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:24:03 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:24:03 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:26:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:26:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:26:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:26:17 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:26:18 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:26:18 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:49:54 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:49:54 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:49:54 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:49:54 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:49:54 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m3:49:54 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m4:20:05 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m4:20:05 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m4:20:05 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m4:20:05 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m4:20:05 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 
+[2m4:20:05 p. m.[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mNo routes matched location "/dashboard/kpi/caja-actual" 

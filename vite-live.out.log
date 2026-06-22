@@ -1,0 +1,96 @@
+
+> sistema-de-facturacion@0.0.0 dev
+> vite --host 127.0.0.1
+
+
+  [32m[1mVITE[22m v8.0.12[39m  [2mready in [0m[1m1269[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m12:08:36 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/invoice/InvoicePreview.jsx[22m
+[2m12:09:04 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m12:56:15 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.jsx[22m
+[2m12:57:12 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m12:58:32 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/invoice/InvoicePreview.jsx[22m
+[2m12:58:49 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/invoice/InvoicePreview.jsx[22m
+[2m12:59:15 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:02:21 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/invoice/InvoicePreview.jsx[22m
+[2m2:28:17 p. m.[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m2:28:18 p. m.[22m [36m[1m[vite][22m[39m server restarted.
+[2m2:28:23 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.jsx[22m
+[2m2:28:32 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/invoice/InvoicePreview.jsx[22m
+[2m2:28:40 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/invoice/InvoicePreview.jsx[22m
+[2m2:28:45 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m2:29:42 p. m.[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m2:29:43 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because lockfile has changed
+[2m2:29:43 p. m.[22m [36m[1m[vite][22m[39m server restarted.
+[2m2:29:44 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [optimizer] bundling dependencies...
+[2m11:58:43 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx, /src/features/dashboard/Dashboard.jsx, /src/components/layout/AppShell.jsx, /src/features/invoicing/InvoiceForm.jsx, /src/features/inventory/Inventory.jsx, /src/features/crm/CRM.jsx, /src/features/inventory/ProductEntry.jsx, /src/features/cash/CashDesk.jsx, /src/features/invoicing/InvoiceList.jsx, /src/features/service/ServiceDesk.jsx, /src/features/fiscal/Fiscal.jsx, /src/features/reports/Reports.jsx, /src/features/settings/SettingsPage.jsx and 3 more[22m
+[2m11:59:01 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m11:59:43 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceForm.jsx[22m
+[2m12:04:09 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceForm.jsx[22m
+[2m12:06:53 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/reports/Reports.jsx[22m
+[2m12:09:43 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m12:10:22 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m12:11:02 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m12:11:29 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m1:27:02 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m1:44:18 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx[22m
+[2m1:45:36 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m1:52:36 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx[22m
+[2m1:52:36 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx[22m
+[2m1:53:45 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx, /src/components/layout/AppShell.jsx, /src/features/auth/AuthPage.jsx[22m
+[2m2:06:57 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m2:08:03 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m2:09:00 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m2:23:51 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/reports/Reports.jsx[22m
+[2m2:23:52 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [optimizer] bundling dependencies...
+[2m2:23:56 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [optimizer] bundling dependencies...
+[2m2:23:57 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33mjspdf-autotable, jspdf[32m[39m
+[2m2:23:57 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m2:24:06 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/reports/Reports.jsx[22m
+[2m2:25:03 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m2:26:50 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m2:27:53 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/reports/Reports.jsx[22m
+[2m2:44:34 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m2:44:34 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/reports/Reports.jsx[22m
+[2m2:44:34 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx, /src/components/layout/AppShell.jsx, /src/features/auth/AuthPage.jsx[22m
+[2m2:44:34 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx[22m
+[2m2:44:34 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:44:34 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m2:44:34 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/reports/Reports.jsx[22m
+[2m2:47:31 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m2:47:31 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m2:47:31 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/reports/Reports.jsx[22m
+[2m2:47:31 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx, /src/components/layout/AppShell.jsx, /src/features/auth/AuthPage.jsx[22m
+[2m2:47:31 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx[22m
+[2m2:47:31 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/services/fiscalReportPdf.js[22m
+[2m3:42:21 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/ui/DataTable.jsx[22m
+[2m3:42:21 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/ui/DataTable.jsx[22m
+[2m3:42:33 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx, /src/features/dashboard/Dashboard.jsx, /src/components/layout/AppShell.jsx, /src/features/inventory/Inventory.jsx, /src/features/crm/CRM.jsx, /src/features/inventory/ProductEntry.jsx, /src/features/cash/CashDesk.jsx, /src/features/invoicing/InvoiceList.jsx, /src/features/service/ServiceDesk.jsx, /src/features/fiscal/Fiscal.jsx, /src/features/reports/Reports.jsx, /src/features/settings/SettingsPage.jsx, /src/features/quotes/QuoteList.jsx and 3 more[22m
+[2m3:43:22 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx, /src/features/dashboard/Dashboard.jsx, /src/components/layout/AppShell.jsx, /src/features/inventory/Inventory.jsx, /src/features/crm/CRM.jsx, /src/features/inventory/ProductEntry.jsx, /src/features/cash/CashDesk.jsx, /src/features/invoicing/InvoiceList.jsx, /src/features/service/ServiceDesk.jsx, /src/features/fiscal/Fiscal.jsx, /src/features/reports/Reports.jsx, /src/features/settings/SettingsPage.jsx, /src/features/quotes/QuoteList.jsx and 3 more[22m
+[2m3:43:57 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx, /src/features/dashboard/Dashboard.jsx, /src/components/layout/AppShell.jsx, /src/features/inventory/Inventory.jsx, /src/features/crm/CRM.jsx, /src/features/inventory/ProductEntry.jsx, /src/features/cash/CashDesk.jsx, /src/features/invoicing/InvoiceList.jsx, /src/features/service/ServiceDesk.jsx, /src/features/fiscal/Fiscal.jsx, /src/features/reports/Reports.jsx, /src/features/settings/SettingsPage.jsx, /src/features/quotes/QuoteList.jsx and 3 more[22m
+[2m3:44:53 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceForm.jsx[22m
+[2m3:45:02 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceForm.jsx[22m
+[2m3:45:09 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m3:45:25 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m3:46:31 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m3:46:41 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/layout/AppShell.jsx[22m
+[2m3:47:06 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx[22m
+[2m3:47:24 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/ui/Autocomplete.jsx[22m
+[2m3:47:31 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ui/ErrorBoundary.jsx, /src/index.css[22m
+[2m3:47:36 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx[22m
+[2m3:47:55 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx, /src/components/layout/AppShell.jsx, /src/features/auth/AuthPage.jsx[22m
+[2m3:48:05 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx[22m
+[2m3:48:14 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx, /src/features/dashboard/Dashboard.jsx, /src/components/layout/AppShell.jsx, /src/features/inventory/Inventory.jsx, /src/features/crm/CRM.jsx, /src/features/inventory/ProductEntry.jsx, /src/features/cash/CashDesk.jsx, /src/features/invoicing/InvoiceList.jsx, /src/features/service/ServiceDesk.jsx, /src/features/fiscal/Fiscal.jsx, /src/features/reports/Reports.jsx, /src/features/settings/SettingsPage.jsx, /src/features/quotes/QuoteList.jsx and 6 more[22m
+[2m3:49:10 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/ui/DataTable.jsx[22m
+[2m3:49:15 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.jsx, /src/features/dashboard/Dashboard.jsx, /src/components/layout/AppShell.jsx, /src/features/inventory/Inventory.jsx, /src/features/crm/CRM.jsx, /src/features/inventory/ProductEntry.jsx, /src/features/cash/CashDesk.jsx, /src/features/invoicing/InvoiceList.jsx, /src/features/service/ServiceDesk.jsx, /src/features/fiscal/Fiscal.jsx, /src/features/reports/Reports.jsx, /src/features/settings/SettingsPage.jsx, /src/features/quotes/QuoteList.jsx and 6 more[22m
+[2m3:51:55 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m4:08:08 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceForm.jsx[22m
+[2m4:08:20 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/layout/AppShell.jsx[22m
+[2m4:08:26 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceList.jsx[22m
+[2m4:08:33 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/ui/Autocomplete.jsx[22m
+[2m4:09:27 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceForm.jsx[22m
+[2m4:09:33 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceForm.jsx[22m
+[2m5:46:10 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceForm.jsx[22m
+[2m5:46:15 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/ui/Autocomplete.jsx[22m
+[2m5:48:00 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/invoicing/InvoiceForm.jsx[22m

@@ -1,0 +1,125 @@
+
+> sistema-de-facturacion@0.0.0 dev
+> vite --host 127.0.0.1 --port 5173
+
+
+  [32m[1mVITE[22m v8.0.12[39m  [2mready in [0m[1m3736[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m10:30:51 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m10:31:28 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m10:31:43 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/layout/AppShell.jsx, /src/index.css[22m
+[2m10:31:57 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[2m10:32:19 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/cash/CashDesk.jsx, /src/index.css[22m
+[2m10:32:28 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/cash/CashDesk.jsx, /src/index.css[22m
+[2m10:32:42 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/cash/CashDesk.jsx, /src/index.css[22m
+[2m10:33:01 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/cash/CashDesk.jsx, /src/index.css[22m
+[2m10:33:38 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/cash/CashDesk.jsx, /src/index.css[22m
+[2m10:33:48 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/cash/CashDesk.jsx, /src/index.css[22m
+[2m10:33:54 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/cash/CashDesk.jsx, /src/index.css[22m
+[2m10:34:02 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/cash/CashDesk.jsx, /src/index.css[22m
+[2m10:34:12 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/layout/AppShell.jsx, /src/context/CompanyProvider.jsx, /src/features/pos/POS.jsx, /src/features/dashboard/Dashboard.jsx, /src/features/invoicing/InvoiceList.jsx, /src/features/invoicing/InvoiceForm.jsx, /src/features/quotes/QuoteList.jsx, /src/features/delivery/DeliveryNotes.jsx, /src/features/inventory/Inventory.jsx, /src/features/inventory/ProductEntry.jsx, /src/features/receivables/Receivables.jsx, /src/features/payables/Payables.jsx and 8 more[22m
+[2m10:34:22 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m10:34:22 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m10:34:49 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m10:35:12 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m10:35:19 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m10:36:29 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m10:50:28 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m10:51:12 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m10:51:44 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m11:25:59 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m11:26:07 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m11:26:19 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m11:26:32 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m11:26:41 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m11:26:49 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/reports/Reports.jsx, /src/index.css[22m
+[2m11:32:20 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:32:26 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m11:32:27 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/settings/SettingsPage.jsx, /src/index.css[22m
+[2m11:32:33 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:32:42 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m11:32:42 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m11:32:43 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m11:32:44 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m11:32:52 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/accounting/AccountingJournal.jsx, /src/index.css[22m
+[2m11:32:54 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/accounting/AccountingJournal.jsx, /src/index.css[22m
+[2m11:32:58 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/delivery/DeliveryNotes.jsx, /src/index.css[22m
+[2m11:32:58 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/settings/SettingsPage.jsx, /src/index.css[22m
+[2m11:32:58 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/delivery/DeliveryNotes.jsx, /src/index.css[22m
+[2m11:32:58 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/delivery/DeliveryNotes.jsx, /src/index.css[22m
+[2m11:33:00 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/payables/Payables.jsx, /src/index.css[22m
+[2m11:33:01 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/payables/Payables.jsx, /src/index.css[22m
+[2m11:33:03 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/payables/Payables.jsx, /src/index.css[22m
+[2m11:33:04 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/receivables/FinancialMovements.jsx, /src/index.css[22m
+[2m11:33:04 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/receivables/FinancialMovements.jsx, /src/index.css[22m
+[2m11:33:06 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/receivables/FinancialMovements.jsx, /src/index.css[22m
+[2m11:33:06 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/layout/AppShell.jsx, /src/index.css[22m
+[2m11:33:07 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/layout/AppShell.jsx, /src/index.css[22m
+[2m11:33:09 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelMassPrintDialog.jsx[22m
+[2m11:33:10 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelMassPrintDialog.jsx[22m
+[2m11:33:11 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelMassPrintDialog.jsx[22m
+[2m11:33:12 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/crm/CRM.jsx, /src/index.css[22m
+[2m11:33:15 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:33:28 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/settings/SettingsPage.jsx, /src/index.css[22m
+[2m11:33:30 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m11:33:31 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m11:33:37 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:34:01 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/settings/SettingsPage.jsx, /src/index.css[22m
+[2m11:34:06 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:06 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:07 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:13 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:14 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:16 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:16 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:17 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:19 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:20 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:21 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:34:31 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:34:43 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/settings/SettingsPage.jsx, /src/index.css[22m
+[2m11:35:01 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:35:07 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/settings/SettingsPage.jsx, /src/index.css[22m
+[2m11:35:19 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:35:22 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:35:33 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/settings/SettingsPage.jsx, /src/index.css[22m
+[2m11:35:49 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:36:02 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/settings/SettingsPage.jsx, /src/index.css[22m
+[2m11:36:12 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:36:34 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:36:50 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:37:03 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:37:13 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:37:22 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:37:30 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:37:42 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:37:52 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:38:01 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:38:08 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:38:13 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:38:45 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:39:01 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:39:14 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:39:38 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m11:41:14 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/settings/SettingsPage.jsx, /src/index.css[22m
+[2m11:41:31 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/payables/Payables.jsx, /src/index.css[22m
+[2m11:50:44 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx, /src/components/label/LabelDesigner.jsx, /src/components/label/LabelMassPrintDialog.jsx, /src/components/label/LabelPrinterProfileDialog.jsx, /src/features/settings/SettingsPage.jsx[22m
+[2m11:51:46 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx, /src/components/label/LabelDesigner.jsx, /src/components/label/LabelMassPrintDialog.jsx, /src/components/label/LabelPrinterProfileDialog.jsx, /src/features/settings/SettingsPage.jsx[22m
+[2m11:51:47 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx, /src/components/label/LabelDesigner.jsx, /src/components/label/LabelMassPrintDialog.jsx, /src/components/label/LabelPrinterProfileDialog.jsx, /src/features/settings/SettingsPage.jsx[22m
+[2m11:51:47 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx, /src/components/label/LabelDesigner.jsx, /src/components/label/LabelMassPrintDialog.jsx, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m11:52:37 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx[22m
+[2m11:52:42 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m
+[2m11:52:52 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelMassPrintDialog.jsx[22m
+[2m11:53:00 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m11:53:55 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m11:54:11 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx, /src/components/label/LabelDesigner.jsx, /src/components/label/LabelMassPrintDialog.jsx, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m12:08:37 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m12:08:50 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m12:09:01 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx, /src/components/label/LabelPrinterProfileDialog.jsx[22m
+[2m12:09:46 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/features/inventory/Inventory.jsx, /src/components/label/LabelPrinterProfileDialog.jsx, /src/components/label/LabelDesigner.jsx, /src/components/label/LabelMassPrintDialog.jsx, /src/features/settings/SettingsPage.jsx[22m
+[2m1:02:11 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ui/Button.jsx, /src/index.css[22m
+[2m1:09:05 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelMassPrintDialog.jsx[22m
+[2m1:09:19 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/features/inventory/Inventory.jsx, /src/index.css[22m
+[2m1:09:54 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelMassPrintDialog.jsx[22m
+[2m1:10:03 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/label/LabelDesigner.jsx[22m

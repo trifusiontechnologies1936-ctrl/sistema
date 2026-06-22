@@ -1,0 +1,2 @@
+[2m1:07:29 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] SyntaxError: The requested module '/src/lib/formatters.js' does not provide an export named 'formatDateTime'
+[2m1:07:29 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/features/receivables/Receivables.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
